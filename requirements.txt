@@ -1,0 +1,3 @@
+# Python dependencies for the Group 14 Topic 3 chart-generation scripts
+pandas>=2.0
+matplotlib>=3.7
